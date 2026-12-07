@@ -4,8 +4,8 @@ from __future__ import annotations
 
 import ast
 import sys
-from pathlib import Path
 from collections.abc import Callable
+from pathlib import Path
 
 from .models import AcceptanceVerdict, InterfaceContract, SandboxBuildRun
 
